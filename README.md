@@ -1,10 +1,12 @@
 # Fridge Light 3 A.M. Meatloaf
 
-![make.fun](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d.svg)
-![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/indra260/fridge-light-3am-meatloaf-1213/rank.svg)
-![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/indra260/fridge-light-3am-meatloaf-1213/reward.svg)
+[![make.fun](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+[![Rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/indra260/fridge-light-3am-meatloaf-1213/rank.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+[![Reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/indra260/fridge-light-3am-meatloaf-1213/reward.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
 
 ## About
+
+Bounty: https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d
 
 A one-line entry for the make.fun contest "Your Fridge Light Saw Everything
 at 3 A.M." The fridge light itself narrates: it lit her eating cold meatloaf
